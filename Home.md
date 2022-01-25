@@ -19,8 +19,9 @@
   - DC팬 5v 60x60x15 ([구입한 곳](https://www.openidea.co.kr/goods/goods_view.php?inflow=naverPay&goodsNo=1000009439&NaPm=ct%3Dkytj3aku%7Cci%3Dcheckout%7Ctr%3Dppc%7Ctrx%3D%7Chk%3D5316a61773aceee85637577606a238e70e2a434b))
   - 휴대용 기포기 USB용 ([구입한 곳](https://search.shopping.naver.com/catalog/25738065780?query=usb%20%EA%B8%B0%ED%8F%AC%EA%B8%B0&NaPm=ct%3Dkytj105c%7Cci%3D3ccf45cf14bfe64a2b42fb2213ede7b1c4f1100d%7Ctr%3Dslsl%7Csn%3D95694%7Chk%3Df8d1e4a374fde6e0a69ebd78a3dcae8c95b7be3d))
   - 전원
-    - DCtoDC 컨버터 (5v 스텝다운)
-    - DC아답터 (12v 사용) 
+    - ~DCtoDC 컨버터 (5v 스텝다운)~
+    - ~DC아답터 (12v 사용)~
+    - DC아답터 (5V 4A 이상) 
   - DC모터 드라이버 (PWM) ([구입한 곳](https://www.openidea.co.kr/goods/goods_view.php?inflow=naverPay&goodsNo=1000001080&NaPm=ct%3Dkytjdd04%7Cci%3Dcheckout%7Ctr%3Dppc%7Ctrx%3D%7Chk%3D38ecc9077fb13e17abb405f85cef6ae96cc7bd06))
   - 기타 부품
     - 200~500옴 저항 => neopixel din
